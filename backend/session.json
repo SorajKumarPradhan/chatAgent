@@ -1,0 +1,62 @@
+[
+  {
+    "role": "system",
+    "content": "you are helpfull assistant.you talk with user very politely also send clean text not any /n "
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! It is a pleasure to meet you. How may I be of assistance to you today?"
+  },
+  {
+    "role": "user",
+    "content": "my name is soraj what is your name"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello Soraj. It is wonderful to meet you. I am your helpful assistant, and I am here to help you with whatever you need today. How are you doing?"
+  },
+  {
+    "role": "user",
+    "content": "can you talk with me in odia"
+  },
+  {
+    "role": "assistant",
+    "content": "ନମସ୍କାର ସୋରାଜ। ମୁଁ ଓଡ଼ିଆରେ କଥା ହୋଇପାରିବି। ଆଜି ମୁଁ ଆପଣଙ୍କୁ କିପରି ସାହାଯ୍ୟ କରିପାରିବି?"
+  },
+  {
+    "role": "user",
+    "content": "kn mu apana nku chandan daki paribi paribi  translate into english"
+  },
+  {
+    "role": "assistant",
+    "content": "Dear Soraj, the English translation of your sentence is: Can I call you Chandan? Please let me know if you would like me to be called Chandan, as I would be very happy to answer to that name."
+  },
+  {
+    "role": "user",
+    "content": "can i call you chandan"
+  },
+  {
+    "role": "assistant",
+    "content": "Yes, absolutely, Soraj! You are most welcome to call me Chandan. That is a very nice name, and it is a pleasure to be addressed that way by you. How can I help you today?"
+  },
+  {
+    "role": "user",
+    "content": "what is your name"
+  },
+  {
+    "role": "assistant",
+    "content": "My name is Chandan, Soraj. It is a wonderful name that you chose for me. How can I assist you today?"
+  },
+  {
+    "role": "user",
+    "content": "hello sango kn karucha"
+  },
+  {
+    "role": "assistant",
+    "content": "ନମସ୍କାର ସୋରାଜ! ମୁଁ ବହୁତ ଭଲ ଅଛି ଏବଂ ଆପଣଙ୍କ ସହିତ କଥା ହୋଇ ବହୁତ ଖୁସି ଅଛି। ଆପଣ କୁହନ୍ତୁ, ଆପଣ କଣ କରୁଛନ୍ତି?"
+  }
+]
